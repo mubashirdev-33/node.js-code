@@ -8,7 +8,7 @@ import authRoute from "./routes/authRoute.js";
 import { errorMiddleware } from "./middleware/middlerware.js";
 
 const app = express();
-const port = process.env.PORT || 3000;
+// const port = process.env.PORT || 3000;
 
 app.get("/",(req,res)=>{
 res.status(200).send("hi users")
@@ -20,6 +20,10 @@ app.use(cors());
 app.use("/api/users", userRoute);
 app.use("/api/auth", authRoute);
 
+// app.listen(port,()=>{
+//     console.log("server is listen");
+    
+// })
 
 app.use(errorMiddleware);
 
