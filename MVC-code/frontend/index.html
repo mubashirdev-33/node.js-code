@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">U</div>
+                <h2>UserPanel</h2>
+            </div>
+
+            <div class="sidebar-menu">
+                <p class="menu-heading">MENU</p>
+
+                <a href="#" class="menu-link active">
+                    <span>▦</span>
+                    Users
+                </a>
+
+                <a href="#" class="menu-link">
+                    <span>⚙</span>
+                    Settings
+                </a>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="profile-avatar">A</div>
+                <div>
+                    <h4>Admin</h4>
+                    <p>Administrator</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="breadcrumb">Dashboard / Users</p>
+                    <h1>User Management</h1>
+                </div>
+
+                <div class="admin-badge">
+                    <span class="online-dot"></span>
+                    Admin Panel
+                </div>
+            </header>
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-section">
+                <div>
+                    <h2>Manage Your Users</h2>
+                    <p>View and manage all registered users from one place.</p>
+                </div>
+
+                <div class="welcome-icon">👥</div>
+            </section>
+
+            <!-- USERS SECTION -->
+            <section class="users-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>All Users</h2>
+                        <p>List of registered users</p>
+                    </div>
+
+                    <div class="user-count">
+                        <span>●</span> User Directory
+                    </div>
+                </div>
+
+                <!-- FILTERS -->
+                <div class="filters">
+
+                    <div class="filter-group">
+                        <label for="limit">Users Per Page</label>
+                        <select id="limit">
+                            <option value="5">5 Users</option>
+                            <option value="10" selected>10 Users</option>
+                            <option value="20">20 Users</option>
+                            <option value="50">50 Users</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="page">Page</label>
+                        <select id="page">
+                            <option value="1" selected>Page 1</option>
+                            <option value="2">Page 2</option>
+                            <option value="3">Page 3</option>
+                            <option value="4">Page 4</option>
+                            <option value="5">Page 5</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="sort">Sort By Username</label>
+                        <select id="sort">
+                            <option value="1">Ascending (A - Z)</option>
+                            <option value="-1">Descending (Z - A)</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- TABLE -->
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>USERNAME</th>
+                                <th>EMAIL ADDRESS</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="userTable">
+                            <tr>
+                                <td colspan="3" class="empty-message">
+                                    Users will appear here.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- PAGINATION -->
+                <div class="pagination">
+
+                    <p id="pageInfo">Showing users</p>
+
+                    <div class="pagination-buttons">
+                        <button id="prevBtn" class="page-btn" disabled>
+                            ← Previous
+                        </button>
+
+                        <button id="nextBtn" class="page-btn">
+                            Next →
+                        </button>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <footer>
+                © 2026 UserPanel. All rights reserved.
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

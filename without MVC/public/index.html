@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header class="navbar">
+        <div class="logo">Auto<span>Drive.</span></div>
+
+        <div class="nav-text">Premium Car Collection</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div>
+                <p class="tagline">DISCOVER YOUR NEXT RIDE</p>
+
+                <h1>Explore Our <span>Car Collection</span></h1>
+
+                <p class="description">
+                    Discover the latest collection of premium vehicles.
+                    Find your perfect ride from our exclusive collection.
+                </p>
+            </div>
+
+            <div class="hero-icon">🏎️</div>
+        </section>
+
+        <section class="collection-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">OUR INVENTORY</p>
+                    <h2>Available Cars</h2>
+                </div>
+
+                <button class="refresh-btn" onclick="getCars()">
+                    ↻ Refresh Cars
+                </button>
+            </div>
+
+<div class="filters">
+
+    <input
+        type="number"
+        id="minPrice"
+        placeholder="Minimum Price"
+    >
+
+    <input
+        type="number"
+        id="maxPrice"
+        placeholder="Maximum Price"
+    >
+
+    <select id="companyFilter">
+        <option value="all">All Companies</option>
+        <option value="Toyota">Toyota</option>
+        <option value="Honda">Honda</option>
+    </select>
+
+    <select id="sortPrice">
+        <option value="default">Default Price</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+    </select>
+
+    <button onclick="applyFilters()">Apply Filters</button>
+
+</div>
+
+            <div id="carContainer" class="car-grid">
+
+                <p class="loading">Loading cars...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AutoDrive. All Rights Reserved.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
